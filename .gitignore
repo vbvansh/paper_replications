@@ -1,0 +1,53 @@
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+*token*
+*credentials*
+
+# Private notes and machine-specific files
+CLAUDE.md
+HANDOFF.md
+.claude/
+.vscode/
+jobs/
+logs/
+
+# Papers are linked in the README, not redistributed
+research_papers/
+*.pdf
+
+# Medical images, patient-level tables and other data
+data/
+*.nii
+*.nii.gz
+*.dcm
+*.mha
+*.npz
+*.b2nd
+*.pkl
+manifest.csv
+lesions.csv
+patients.csv
+tracking*.json
+
+# Environments, caches, model weights and outputs
+envs/
+.cache/
+third_party/
+outputs/
+checkpoints/
+*.sif
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+wandb/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
