@@ -3,7 +3,7 @@
 Replication of *Exploiting Longitudinal Context in Clinician-Verified Interactive Lesion Tracking* (Kirchhoff, Rokuss et al., MICCAI 2026).
 [Paper](https://arxiv.org/abs/2605.23118) · [Official code](https://github.com/MIC-DKFZ/LongiSeg) · [Released model](https://huggingface.co/ykirchhoff/LongiTrack)
 
-**Status:** paper and released code reviewed ([paper_review.md](paper_review.md)). No experiments run yet.
+**Status:** paper and released code reviewed ([paper_review.md](paper_review.md)). Experiments are in [experiments](../../experiments/).
 
 ## The idea
 
@@ -25,6 +25,15 @@ A tumour is marked with one point on an earlier CT scan. Registration carries th
 | Train single-scan, concatenation and difference-weighting models | CancerVerse | Table 1 trends |
 
 The v1.1 model is not used on PanTrack, because PanTrack is part of its training data.
+
+## Official code
+
+The authors' code is used unchanged at a fixed version. It is not copied into this repository.
+
+```bash
+git clone https://github.com/MIC-DKFZ/LongiSeg.git code/verified_lesion_tracking/LongiSeg
+git -C code/verified_lesion_tracking/LongiSeg checkout aa9c57bdcbb8a0fb3164edabf86a618744e8ee10
+```
 
 ## Data
 

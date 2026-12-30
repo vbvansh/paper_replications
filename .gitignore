@@ -31,11 +31,14 @@ manifest.csv
 lesions.csv
 patients.csv
 tracking*.json
+*_per_lesion.csv
+*_per_case.csv
 
 # Environments, caches, model weights and outputs
 envs/
 .cache/
 third_party/
+code/*/LongiSeg/
 outputs/
 checkpoints/
 *.sif
