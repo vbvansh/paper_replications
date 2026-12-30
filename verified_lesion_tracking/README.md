@@ -28,8 +28,9 @@ The v1.1 model is not used on PanTrack, because PanTrack is part of its training
 
 ## Data
 
-| Dataset | Content | Licence |
-|---|---|---|
-| [PanTrack](https://huggingface.co/datasets/mrokuss/PanTrack) | 45 patients, 161 CT scans, tumours linked over time | CC BY-NC 4.0 |
-| [CancerVerse](https://huggingface.co/datasets/BodyMaps/CancerVerse) (liver part) | 3204 patients, 8201 CT scans, tumours **not** linked over time | CC BY-NC-ND 4.0 |
-| [Longitudinal-CT](https://doi.org/10.57754/FDAT.qwsry-7t837) (autoPET IV) | 300 melanoma patients, two dates each | CC BY-NC 4.0 |
+| Dataset | Content | Licence | Role in the paper |
+|---|---|---|---|
+| [PanTrack](https://huggingface.co/datasets/mrokuss/PanTrack) | 45 patients, 161 CT scans, tumours linked over time | CC BY-NC 4.0 | Test only |
+| [Longitudinal-CT](https://doi.org/10.57754/FDAT.qwsry-7t837) (autoPET IV) | 300 melanoma patients, two dates each | CC BY-NC 4.0 | Training and test |
+| [Synthetic follow-ups](https://doi.dkfz.de/10.6097/DKFZ/IR/E230/20250324_1.zip) | 2,606 CT pairs with a simulated second date | CC BY-NC-SA 4.0 | Pretraining |
+| [CancerVerse](https://huggingface.co/datasets/BodyMaps/CancerVerse) (liver part) | 3204 patients, 8201 CT scans, tumours **not** linked over time | CC BY-NC-ND 4.0 | Not used (our extension) |

@@ -44,13 +44,13 @@
 | The paper gives no NSD tolerance and no definition of a detected lesion. The released tracking evaluation reports neither metric | Dice can be compared directly; NSD and detection rate need our own stated definitions |
 | The released evaluation skips lesions without a prediction file | Count missing predictions and report them |
 | The released v1.0 settings list all 670 autoPET scans, and the paper's test patients are not listed | The autoPET test row cannot be safely reproduced with the released model |
-| Only finished models are released, not the pretrained-only one | Reproducing pretraining needs the synthetic dataset (about 700 GB) |
+| Only finished models are released, not the pretrained-only one | Reproducing pretraining needs the [synthetic dataset](https://github.com/MIC-DKFZ/LesionLocator#%EF%B8%8F-lesion-dataset-with-synthetic-follow-ups) (2,606 pairs, 709 GB). Single files can be read from the archive, so a subset is possible |
 | The baseline tumour mask is passed to the network but dropped before the first layer | The released code matches the paper: image and point only |
 | Training points are weighted by squared distance to the tumour *edge* in the code, and by inverse squared distance to the *centre* in the paper | Follow the code, note the difference |
 
 ## Using CancerVerse
 
-CancerVerse is not used in the paper. It is an extension that can test the paper's claims on far more real follow-up data.
+CancerVerse is not used in the paper, so there are no published numbers to compare with. It is an extension that can test the paper's claims on far more real follow-up data.
 
 | | autoPET IV (paper) | CancerVerse, liver part |
 |---|---|---|
